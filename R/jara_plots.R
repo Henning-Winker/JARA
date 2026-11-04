@@ -118,7 +118,7 @@ jrplot_iucn <- function(jara, output.dir=getwd(),as.png=FALSE,width=5,height=4.5
     LC = sum(ifelse(change> ifelse(A1,-40,-20),1,0))/length(change)*100
     old_status <- c(CR,EN,VU,NT,LC)
   } else {
-    LC = sum(ifelse(change> -30,1,0))/length(change)*100
+    LC = sum(ifelse(change> ifelse(A1,-50,-30),1,0))/length(change)*100 # modified RBS 4.11.2026 to correct A1 LC error
     old_status <- c(CR,EN,VU,LC)
   }
   ##NP
