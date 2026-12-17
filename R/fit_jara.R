@@ -397,7 +397,7 @@ fit_jara = function(jarainput,credibility=0.95,
   
   Nobs =length(as.numeric(Resids)[is.na(as.numeric(Resids))==FALSE])
   RMSE = round(100*sqrt(sum(Resids^2,na.rm =TRUE)/(Nobs-1)),1)
-  # Produce statistice describing the Goodness of the Fit
+  # Produce statistic describing the Goodness of the Fit
   GOF = data.frame(Stastistic = c("Nobs","RMSE","DIC"),Value = c(Nobs,RMSE,DIC))
   
   # Save Obs,Fit,Residuals
